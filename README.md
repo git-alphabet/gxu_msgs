@@ -16,7 +16,7 @@ ROS 2 `rosidl` 生成的接口名不含子目录层级（例如 `msg/common/Game
 | `ProjectileAllowance` | `0x0208` | 17mm 剩余发弹量、剩余金币与堡垒发弹量。 |
 | `SentryDecisionStatus` | `0x020D` | 哨兵当前姿态、强化姿态状态、脱战状态、远程/累计兑弹与兑血计数、能量机关可激活状态及能量百分比下界。 |
 | `SentryCmd` | `0x0120` | 哨兵自主决策下行指令：姿态目标、强化姿态请求、兑弹目标、远程兑弹/兑血触发与大能量机关激活请求。 |
-| `TraverseStanceCmd` | 隧道穿越下行 | 穿越准备节点发往电控或仿真姿态适配器的姿态切换与对中指令。 |
+| `TraverseStanceCmd` | 隧道穿越下行 | 穿越准备节点发往电控或仿真姿态适配器的姿态切换指令。 |
 | `TraverseStanceStatus` | 隧道穿越反馈 | 电控或仿真姿态适配器发往穿越准备节点与 `pb_nav2_plugins` 的当前姿态状态。 |
 
 ### `msg/rmul/`（1 条，RMUL 专用）

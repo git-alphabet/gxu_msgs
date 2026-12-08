@@ -8,7 +8,4 @@
 
 std_msgs/Header header
 
-uint8   stance_cmd           # 姿态指令: 0=无操作, 1=普通姿态, 2=穿越姿态
-uint8   alignment_cmd        # 对中指令: 0=无操作, 1=执行上部链对中
-float32 alignment_yaw        # 相对当前上部链朝向的调整量（单位 rad）
-bool    normal_scan_allowed  # 是否允许正常扫描
+uint8 stance_cmd  # 姿态指令: 0=无操作(正常保持), 1=恢复普通姿态, 2=变换穿越姿态
